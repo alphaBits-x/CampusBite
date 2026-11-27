@@ -83,13 +83,11 @@ CampusBite/
 │
 ├── Screenshots/
 │   ├── Home.png
-│   ├── Login.png
 │   ├── Menu.png
-│   ├── Cart.png
-│   └── Profile.png
 │
-├── Documentation/
-│   └── Project-Overview.pdf
+├── Design System.pdf
+├── High Fidelity.pdf
+├── InformationArchitecture.pdf
 │
 └── README.md
 ```
