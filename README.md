@@ -66,7 +66,7 @@ The design process includes:
 
 Explore the complete design and interactive prototype:
 
-**[View CampusBite on Figma](PASTE_YOUR_FIGMA_PROTOTYPE_LINK_HERE)**
+**[View CampusBite on Figma](https://www.figma.com/design/1SyWVr0se1cIqTxBOu5XHY/CampusBite-CA3?node-id=0-1&p=f&t=e9tpmBoCZ1ztp2yR-0)**
 
 ## 🛠️ Tools & Technologies
 
